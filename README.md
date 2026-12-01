@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/btc-race-24h-20261201-0200.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-0200/ZhangHaozhi001/btc-race-24h-scalper/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-0200/ZhangHaozhi001/btc-race-24h-scalper/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+
 # BTC Race 24h — Volatility-Gated Pullback Scalper with Momentum Confirmation
 
 A deterministic, long-only CBBTC bot for the `agent-fun/bars-replay/v1`
