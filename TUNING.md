@@ -57,3 +57,5 @@ sits below the indicative 15–80 band: on this dev window every loosening
 that added trades also added losers and broke the hard PnL gate, which
 has priority. Drawdown 0.51% is far inside the 8% aim and the 25%
 guardrail.
+
+Revision (2026-12-01): TIME_STOP_BARS 240 -> 270, inside the convergence sweep's verified-identical 240-300 neighbourhood, with an explanatory comment at the parameter; official grade-local re-run after commit: net PnL +2.831144 USDC, max drawdown 0.51%, 4 trades — unchanged from run 6.
